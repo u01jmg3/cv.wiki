@@ -16,7 +16,7 @@
 
 ## How do you change the number of rows displayed in the Professional Development section?
 
-- Open [`./includes/config.inc.php`](../tree/master/includes/config.inc.php) and adjust the `ROWS_PROFESSIONAL_DEVELOPMENT` constant
+- Open [`./includes/config.inc.php`](../tree/master/includes/config.inc.php#L6) and adjust the `ROWS_PROFESSIONAL_DEVELOPMENT` constant
 
 ## How do you display a profile picture?
 
