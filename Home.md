@@ -1,1 +1,1 @@
-Welcome to the cv wiki!
+- [FAQ](FAQ)
