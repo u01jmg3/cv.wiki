@@ -1,6 +1,6 @@
 ## How do you change the primary colour?
 
-- Open [`./html/cv.yaml`](cv/blob/master/html/cv.yaml) and change the `primaryColour` to another RGB colour
+- Open [`./html/cv.yaml`](cv/master/html/cv.yaml) and change the `primaryColour` to another RGB colour
 
 
 ## How do you change the contents of the PDF?
