@@ -26,7 +26,7 @@
 
 ## How do you switch from generating a PDF to viewing as a web page?
 
-- Open [`./includes/config.inc.php`](../tree/master/includes/config.inc.php) and change `PDF_MODE` to `false`
+- Open [`./includes/config.inc.php`](../tree/master/includes/config.inc.php#L12) and change `PDF_MODE` to `false`
 
 --
 
