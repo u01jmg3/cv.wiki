@@ -20,7 +20,7 @@
 
 ## How do you display a profile picture?
 
-- Open [`./includes/config.inc.php`](../tree/master/includes/config.inc.php) and change `SHOW_PROFILE_PICTURE` to `true`
+- Open [`./includes/config.inc.php`](../tree/master/includes/config.inc.php#L9) and change `SHOW_PROFILE_PICTURE` to `true`
   - Remember to populate `basics->picture` in [`cv.yaml`](../tree/master/html/cv.yaml#L8) with a link to an image
 
 
