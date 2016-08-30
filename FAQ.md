@@ -1,6 +1,6 @@
 ## How do you change the primary colour?
 
-- Open `./html/cv.yaml` and change the `primaryColour` to another RGB colour
+- Open [`./html/cv.yaml`](html/cv.yaml) and change the `primaryColour` to another RGB colour
 
 
 ## How do you change the contents of the PDF?
@@ -27,3 +27,9 @@
 ## How do you switch from generating a PDF to viewing as a web page?
 
 - Open `./html/includes/config.inc.php` and change `PDF_MODE` to `false`
+
+--
+
+## Does this project conform to a CV schema?
+
+- Yes it conforms to [JSON Resume](https://jsonresume.org/schema/)
