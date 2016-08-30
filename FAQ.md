@@ -11,7 +11,7 @@
 
 ## How do you change the number of columns displayed in the Expertise section?
 
-- Open [`./includes/config.inc.php`](../tree/master/includes/config.inc.php) and adjust the `COLUMNS_EXPERTISE` constant
+- Open [`./includes/config.inc.php`](../tree/master/includes/config.inc.php#L3) and adjust the `COLUMNS_EXPERTISE` constant
 
 
 ## How do you change the number of rows displayed in the Professional Development section?
